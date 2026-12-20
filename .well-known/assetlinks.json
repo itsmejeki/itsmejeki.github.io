@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.thejekistudio.cluckyeah",
       "sha256_cert_fingerprints": [
-        "A8:9F:33:B1:91:CE:87:F5:62:8B:DE:CD:6F:0E:BD:9C:67:7A:08:AA:AF:6F:DF:51:49:DF:65:AF:9E:8D:BF:1B"
+        "A8:9F:33:B1:91:CE:87:F5:62:8B:DE:CD:6F:0E:BD:9C:67:7A:08:AA:AF:6F:DF:51:49:DF:65:AF:9E:8D:BF:1B",
+        "4E:C3:25:97:CE:8C:11:B5:4B:A8:28:D3:A2:65:79:BF:36:A9:36:CC:C5:52:F9:59:FA:8F:CD:86:17:AC:AC:00"
       ]
     }
   }
