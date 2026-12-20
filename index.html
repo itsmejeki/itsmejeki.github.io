@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Jeki Studio</title>
+<meta name="description" content="Small, cozy apps made by The Jeki Studio.">
+<link rel="icon" href="img/cluckyeah-icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Gaegu';font-weight:700;font-display:swap;src:url(fonts/gaegu-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Gaegu',cursive;font-weight:700;color:#0E3B2C;background:#BFE3F2 url(img/meadow.jpg) center bottom / cover fixed no-repeat;font-size:21px;line-height:1.3}
+.wrap{max-width:900px;margin:0 auto;padding:48px 22px 60px}
+.card{position:relative;isolation:isolate;padding:28px 32px}
+.card::before,.card::after{content:"";position:absolute;inset:0;border-radius:30px;z-index:-1}
+.card::after{background:rgba(255,241,201,.85);transform:translate(7px,8px);z-index:-2}
+.card::before{background:rgba(255,253,247,.93)}
+header.card{display:flex;align-items:center;gap:22px;margin-bottom:30px}
+header img{width:96px;height:96px;border-radius:24px;flex:0 0 96px}
+h1{font-size:58px;line-height:1;margin:0}
+.tag{font-size:24px;color:#2F8A5F;margin-top:6px}
+h2{font-size:32px;margin:0 0 14px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.app{display:flex;flex-direction:column;gap:10px}
+.app-top{display:flex;gap:16px;align-items:center}
+.app-top img{width:76px;height:76px;border-radius:20px}
+.app h3{font-size:34px;margin:0;line-height:1}
+.app .sub{color:#2F8A5F;font-size:20px}
+.app p{margin:0;font-weight:400}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-flex;align-items:center;border-radius:999px;padding:10px 20px;font-size:21px;text-decoration:none;box-shadow:0 3px 0 rgba(138,99,66,.35);background:#FFFDF7;color:#0E3B2C}
+.btn.primary{background:#2F8A5F;color:#fff}
+.soon{opacity:.85}
+.soon .chicks{font-size:44px}
+footer{text-align:center;margin-top:34px;font-size:18px}
+footer .card{display:inline-block;padding:10px 24px}
+@media (max-width:560px){h1{font-size:44px}header img{width:72px;height:72px;flex-basis:72px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="card">
+    <img src="img/cluckyeah-icon.svg" alt="The Jeki Studio chick">
+    <div><h1>The Jeki Studio</h1><div class="tag">Small, cozy apps made with care.</div></div>
+  </header>
+
+  <main>
+    <h2 class="card" style="display:inline-block;padding:10px 24px">Apps</h2>
+    <div class="apps">
+      <article class="card app">
+        <div class="app-top"><img src="img/cluckyeah-icon-192.png" alt="CluckYeah icon"><div><h3>CluckYeah</h3><div class="sub">stretch, study, breathe</div></div></div>
+        <p>A desk clock for your tablet with a chick who grows as you stretch. Stretch routines with tips, a focus timer, breathing guides, and a 22-piece closet to unlock.</p>
+        <div class="links">
+          <a class="btn primary" href="https://itsmejeki.github.io/cluckyeah/">Open the app</a>
+          <a class="btn" href="https://itsmejeki.github.io/cluckyeah/privacy.html">Privacy policy</a>
+        </div>
+      </article>
+      <article class="card app soon">
+        <div class="chicks" aria-hidden="true">🥚 🥚</div>
+        <h3>More on the way</h3>
+        <p>New apps are hatching. Check back soon!</p>
+      </article>
+    </div>
+  </main>
+
+  <footer><div class="card">© 2026 The Jeki Studio · Questions? <a href="https://github.com/itsmejeki/cluckyeah/issues" style="color:#2F8A5F">Open an issue</a></div></footer>
+</div>
+</body>
+</html>
